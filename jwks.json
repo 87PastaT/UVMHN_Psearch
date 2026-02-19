@@ -1,0 +1,9 @@
+{
+    "payload": "eyJzdWIiOiJVVk1ITl9Qc2VhcmNoIiwibmFtZSI6IkFkcmlhbiBMYW56YSIsImFkbWluIjp0cnVlfQ",
+    "signatures": [
+        {
+            "protected": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9",
+            "signature": "sikiy5tdAt32SDEhg2v9kcTYZfgDscvvJXRZ5pdHAL4"
+        }
+    ]
+}

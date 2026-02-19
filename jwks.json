@@ -1,9 +1,12 @@
 {
-    "payload": "eyJzdWIiOiJVVk1ITl9Qc2VhcmNoIiwibmFtZSI6IkFkcmlhbiBMYW56YSIsImFkbWluIjp0cnVlfQ",
-    "signatures": [
+    "keys": [
         {
-            "protected": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9",
-            "signature": "sikiy5tdAt32SDEhg2v9kcTYZfgDscvvJXRZ5pdHAL4"
+            "kty": "RSA",
+            "use": "sig",
+            "alg": "RS256",
+            "kid": "my-key-id-1",
+            "n": "o20zWj48P3tex0YBRsZVoSqBWCHK-InTqM4jdftLyMlQOahCfkQ12VKNX_QPlhsMsPGtAo340HjR0C4tOFbNoLVwaaom9A1_3dgkYgQ18pSoC5Uzxchno6qR4CAkOMFffEeheqV4iHFDaqCNWpnrLjPH_pKCKZzq9RcZl-yW6CSIKbdYO0Pmv2-GadEg0xNtAQ8r5fGpgM7V-rkJOCW5gcng2jXFFClTtlD-8yNwrFHbrlLh6nNNKrouX_HvhhJlgX3Zx6-bhJJHrVhHpGJ4uxDkaRzAmePlmWGIYlWkoxZ9GfIoaktDKA9LyUGCCZx2SZ0gskR8AxMDDruBrVuXZw",
+            "e": "AQAB"
         }
     ]
 }
